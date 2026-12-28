@@ -1,0 +1,8 @@
+.vscode/
+coverage/
+*.bak
+.mypy_cache/
+.DS_Store
+.env.local
+Thumbs.db
+target/
