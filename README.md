@@ -1,0 +1,1 @@
+Connects to a Unix socket serving TLS certificate INI blocks, merges duplicate sections, outputs sorted CSV rows, and exits cleanly on SIGPIPE.
