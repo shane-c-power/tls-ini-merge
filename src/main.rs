@@ -9,3 +9,5 @@ fn main() {
     }
     for (k, v) in map { if writeln!(io::stdout(), "{k},{v}").is_err() { break; } }
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
